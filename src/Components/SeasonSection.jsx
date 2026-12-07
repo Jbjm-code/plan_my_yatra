@@ -177,7 +177,7 @@ const navigate = useNavigate();
 
   useEffect(() => {
   axios
-    .get("https://api.planmyyatra.com/api/packages")
+    .get("https://planmyyatraa.azurewebsites.net/api/packages")
     .then((res) => {
       setRecommendedPackages(res.data);
     })

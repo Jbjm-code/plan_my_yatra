@@ -103,7 +103,7 @@ useState({
 
    
  axios.get(
-  `https://api.planmyyatra.com/api/Packages/slug/${id}`
+  `https://planmyyatraa.azurewebsites.net/api/Packages/slug/${id}`
 )
 
       .then((res) => {
@@ -159,7 +159,7 @@ if (editData.exclusions.some(x => !x.trim())) {
     try {
 
    await axios.put(
-  `https://api.planmyyatra.com/api/Packages/${pkg.id}`,
+  `https://planmyyatraa.azurewebsites.net/api/Packages/${pkg.id}`,
   {
     title: editData.title,
     price: editData.price,

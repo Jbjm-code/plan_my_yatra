@@ -143,7 +143,7 @@ const Login = ({ closeModal }) => {
       setLoading(true);
 
      const res = await fetch(
-  "https://api.planmyyatra.com/api/Admin/login",
+  "https://planmyyatraa.azurewebsites.net/api/Admin/login",
         {
           method: "POST",
 

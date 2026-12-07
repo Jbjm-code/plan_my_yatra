@@ -17,7 +17,7 @@ const AdminForgotPassword = () => {
     try {
 
      const res = await fetch(
-  "https://api.planmyyatra.com/api/Admin/send-otp",
+ "https://planmyyatraa.azurewebsites.net/api/Admin/send-otp",
   {
     method: "POST",
     credentials: "include",

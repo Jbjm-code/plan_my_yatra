@@ -30,7 +30,7 @@ const adminId =
     try {
 
       const res = await fetch(
-  "https://api.planmyyatra.com/api/Admin/verify-otp",
+  "https://planmyyatraa.azurewebsites.net/api/Admin/verify-otp",
   {
     method: "POST",
     credentials: "include",

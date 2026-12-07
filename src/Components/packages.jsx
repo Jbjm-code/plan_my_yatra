@@ -43,7 +43,7 @@ JSON.stringify(editData?.package_name)
 
 useEffect(() => {
  axios.get(
-  `https://api.planmyyatra.com/api/travel-package/${id}`
+  `https://planmyyatraa.azurewebsites.net/api/travel-package/${id}`
 )
     .then((res) => {
       setDbData(res.data);
@@ -84,7 +84,7 @@ const payload = {
 };
 
 await axios.put(
-  `https://api.planmyyatra.com/api/travel-package/${id}`,
+  `https://planmyyatraa.azurewebsites.net/api/travel-package/${id}`,
   payload
 );
 

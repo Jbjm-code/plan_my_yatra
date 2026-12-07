@@ -91,7 +91,7 @@ const AdminProfile = () => {
        console.log("Fetching Admin:", adminId);
 
 const res = await fetch(
-  `https://api.planmyyatra.com/api/Admin/${adminId}`
+  `https://planmyyatraa.azurewebsites.net/api/Admin/${adminId}`
 );
 
 console.log("Status:", res.status);
@@ -225,7 +225,7 @@ if (Object.keys(newErrors).length > 0) {
       try {
 
         const res = await fetch(
-          `https://api.planmyyatra.com/api/Admin/update-admin/${adminId}`,
+          `https://planmyyatraa.azurewebsites.net/api/Admin/update-admin/${adminId}`,
           {
             method: "PUT",
 

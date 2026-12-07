@@ -44,7 +44,7 @@ const AdminResetPassword = () => {
     try {
 
       const res = await fetch(
-        "https://api.planmyyatra.com/api/Admin/reset-password",
+        "https://planmyyatraa.azurewebsites.net/api/Admin/reset-password",
         {
           method: "POST",
 

@@ -61,7 +61,7 @@ const [selectedPackage, setSelectedPackage] =
   useEffect(() => {
 
     axios
-      .get("https://api.planmyyatra.com/api/packages")
+      .get("https://planmyyatraa.azurewebsites.net/api/packages")
 
       .then((res) => {
 
@@ -154,7 +154,7 @@ if (!editData.oldPrice.trim()) {
 }
     await axios.put(
 
-      `https://api.planmyyatra.com/api/packages/${selectedPackage.id}`,
+      `https://planmyyatraa.azurewebsites.net/api/packages/${selectedPackage.id}`,
 
       editData
 
